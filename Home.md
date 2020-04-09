@@ -1,0 +1,28 @@
+# Telerix Dokumentation
+
+## Wie kann ich zur Weiterentwicklung von Telerix beitragen?
+
+Wenn du **C, PHP** oder **Bashskripte** programmieren kannst, oder dich mit **Asterisk, HTML, CSS** oder **Regex** auskennst, kannst du dich gern im öffentlichen Repository an der Entwicklung beteiligen.
+
+Wenn du mich kennst, kannst du gerne auch Verbesserungsvorschläge und Kritik weitergeben.
+
+## Was wird im Moment entwickelt?
+* Es werden Bugfixes an der aktuellen Version vorgenommen.
+
+## Welche Funktionen und Ziele stehen noch auf der ToDo-Liste?
+* Die Möglichkeit bei Telerix einen Passwortschutz einzurichten
+* Ein unterbrechungsfreier Stream, bei dem im Falle eines aussetzenden Internet-Livestreams Stille gesendet wird.
+  Darauf aufbauend soll ein Wechsel des Internetstreams möglich sein, ohne alle Anrufer auflegen zu müssen.
+* Ein seperater Lautstärkeregler mit dem, bei zu lauten Internetstreams, die Lautstärke vermindert werden kann. 
+
+## Ideen
+Ideen werden noch überprüft bevor sie auf die ToDo-Liste kommen oder verworfen werden.
+* Aktivierbarer Sicherheitspin, der von den Anrufern dann vor der Einwahl eingegeben werden muss.
+* Aktivierbare automatische Ablehnung von anonymen Anrufern, ggf. mit einer Ansage.
+* Anrufer Whitelist nur bekannte Nummern aus der Nummerverwaltung werden durchgelassen.
+  Optinal werden unbekannte Anrufer zur Überprüfung an ein SIP-Softphone weitergeleitet,
+  wo sie nach einer manuellen Kontrolle in den Stream kommen oder aufgelegt werden können.
+* Anzeige des aktuellen Traffic durch Asterisk im Webinterface.
+* Eine Möglichkeit mehrere Telerix-Server zusammenzuschalten. Sobald einer seine Kapazitätsgrenze erreicht hat,
+  soll für weitere Anrufer eine andere Nummer angesagt werden, bei der noch Kapazitäten da sind.
+* Eine Möglichkeit das nach der Aktivierung eine Remoteverwaltung möglich ist.
