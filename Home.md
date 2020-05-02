@@ -10,10 +10,9 @@ Wenn du mich kennst, kannst du gerne auch Verbesserungsvorschläge und Kritik we
 * Es werden Bugfixes an der aktuellen Version vorgenommen.
 
 ## Welche Funktionen und Ziele stehen noch auf der ToDo-Liste?
-* Die Möglichkeit bei Telerix einen Passwortschutz einzurichten
 * Ein unterbrechungsfreier Stream, bei dem im Falle eines aussetzenden Internet-Livestreams Stille gesendet wird.
   Darauf aufbauend soll ein Wechsel des Internetstreams möglich sein, ohne alle Anrufer auflegen zu müssen.
-* Ein seperater Lautstärkeregler mit dem, bei zu lauten Internetstreams, die Lautstärke vermindert werden kann. 
+* Ein seperater Lautstärkeregler mit dem, bei zu lauten Internetstreams, die Lautstärke vermindert werden kann.
 
 ## Ideen
 Ideen werden noch überprüft bevor sie auf die ToDo-Liste kommen oder verworfen werden.
@@ -26,3 +25,4 @@ Ideen werden noch überprüft bevor sie auf die ToDo-Liste kommen oder verworfen
 * Eine Möglichkeit mehrere Telerix-Server zusammenzuschalten. Sobald einer seine Kapazitätsgrenze erreicht hat,
   soll für weitere Anrufer eine andere Nummer angesagt werden, bei der noch Kapazitäten da sind.
 * Eine Möglichkeit das nach der Aktivierung eine Remoteverwaltung möglich ist.
+* Eine Möglichkeit mehrere Rufnummern und Streams hinzuzufügen und inividuell zu routen.
