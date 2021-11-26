@@ -16,6 +16,8 @@ Wenn du mich kennst, kannst du gerne auch Verbesserungsvorschläge und Kritik we
 
 ## Ideen
 Ideen werden noch überprüft bevor sie auf die ToDo-Liste kommen oder verworfen werden.
+* Telerix Version - die sicher auf einem normalen vServer läuft. (Abspielen mit Python MP3 Decoder Lib implementieren!)
+* Einstellbare Ansage am Beginn
 * Aktivierbarer Sicherheitspin, der von den Anrufern dann vor der Einwahl eingegeben werden muss.
 * Aktivierbare automatische Ablehnung von anonymen Anrufern, ggf. mit einer Ansage.
 * Anrufer Whitelist nur bekannte Nummern aus der Nummerverwaltung werden durchgelassen.
