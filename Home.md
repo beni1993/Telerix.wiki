@@ -26,6 +26,7 @@ Ideen werden noch überprüft bevor sie auf die ToDo-Liste kommen oder verworfen
   soll für weitere Anrufer eine andere Nummer angesagt werden, bei der noch Kapazitäten da sind.
 * Eine Möglichkeit das nach der Aktivierung eine Remoteverwaltung möglich ist.
 * Eine Möglichkeit mehrere Rufnummern und Streams hinzuzufügen und inividuell zu routen.
+* Checkmk Monitoring
 * Monitoring mit Werten für 
 1.Asterisk Telefonserver (Welche Dienste / Prozesse aus dem Asterisk Kern sind Betriebsrelevant?)
 2.Überwachung der Verbindung zum Icecast-Stream (Das die Verbindung vorhanden ist)
